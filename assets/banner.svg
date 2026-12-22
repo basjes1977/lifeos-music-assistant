@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="t d">
+  <title id="t">lifeos-music-assistant</title>
+  <desc id="d">Apple Music, Sonos and more in LifeOS, through Music Assistant.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="1" stop-color="#161233"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+
+  <clipPath id="card"><rect width="1280" height="360" rx="18"/></clipPath>
+  <g clip-path="url(#card)">
+    <rect width="1280" height="360" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1280" height="6" fill="url(#accent)"/>
+  </g>
+
+  <!-- double music note -->
+  <g transform="translate(110 96)" fill="none" stroke="url(#accent)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M44 128 L44 14 L164 0 L164 112"/>
+    <path d="M44 40 L164 26"/>
+    <ellipse cx="24" cy="132" rx="24" ry="18"/>
+    <ellipse cx="144" cy="118" rx="24" ry="18"/>
+  </g>
+
+  <!-- sound waves towards the speakers -->
+  <g fill="none" stroke="#8B5CF6" stroke-width="6" stroke-linecap="round">
+    <path d="M326 140 Q340 174 326 208" opacity="0.95"/>
+    <path d="M350 124 Q372 174 350 224" opacity="0.6"/>
+    <path d="M374 108 Q404 174 374 240" opacity="0.3"/>
+  </g>
+
+  <text x="436" y="158" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="62" font-weight="700" fill="#F8FAFC" letter-spacing="-1">lifeos-music-assistant</text>
+  <text x="438" y="206" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" fill="#CBD5E1">Apple Music, Sonos and more in LifeOS,</text>
+  <text x="438" y="242" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" fill="#CBD5E1">through Music Assistant.</text>
+
+  <text x="438" y="296" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" fill="#A78BFA">$ bun Tools/MusicAssistant.ts play --player Kitchen --uri &lt;uri&gt;</text>
+</svg>

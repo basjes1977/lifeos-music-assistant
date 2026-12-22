@@ -1,4 +1,24 @@
-# lifeos-music-assistant
+<p align="center">
+  <img src="assets/banner.svg" alt="lifeos-music-assistant: Apple Music, Sonos and more in LifeOS, through Music Assistant" width="100%">
+</p>
+
+<div align="center">
+
+**A LifeOS skill that searches, builds playlists and plays music on your speakers, through Music Assistant**
+
+[![CI](https://github.com/basjes1977/lifeos-music-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/basjes1977/lifeos-music-assistant/actions/workflows/ci.yml)
+[![License](https://img.shields.io/github/license/basjes1977/lifeos-music-assistant?style=flat&label=License&color=60A5FA)](./LICENSE)
+[![For LifeOS](https://img.shields.io/badge/for-LifeOS-8B5CF6?style=flat)](https://github.com/danielmiessler/LifeOS)
+[![Tested with](https://img.shields.io/badge/LifeOS-10.0.215.1_%7C_10.0.311.1-22C55E?style=flat)](./.github/workflows/ci.yml)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Bun](https://img.shields.io/badge/Bun-14151A?style=flat&logo=bun&logoColor=white)](https://bun.sh)
+[![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/basjes)
+
+**[Setup](./Setup.md)** · **[CLI reference](./Tools/MusicAssistant.help.md)** · **[Skill](./SKILL.md)**
+
+</div>
+
+---
 
 A [LifeOS](https://github.com/danielmiessler/LifeOS) skill for [Music Assistant](https://www.music-assistant.io/). Your assistant can search for music, manage playlists and play on the speakers in your house.
 
