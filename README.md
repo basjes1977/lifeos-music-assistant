@@ -1,0 +1,62 @@
+# lifeos-music-assistant
+
+A [LifeOS](https://github.com/danielmiessler/LifeOS) skill for [Music Assistant](https://www.music-assistant.io/). Your assistant can search for music, manage playlists and play on the speakers in your house.
+
+LifeOS already has a Spotify skill. I wanted the same for Apple Music, and Music Assistant turned out to be the easy way in: it holds the Apple Music login, so you do not need an Apple developer account. The skill also works with the other music sources in Music Assistant, and with any speaker it can control. I use it with Sonos.
+
+This is a community add-on. It is not part of LifeOS or Music Assistant.
+
+## What you can ask
+
+- "Play some Example Band in the kitchen."
+- "Keep playing in the kitchen, and add the garden."
+- "Make a playlist of these ten songs."
+- "Take that song off the playlist."
+- "What's playing?"
+- "Set the garden to 20."
+
+Behind this is one command-line tool, which you can also run yourself:
+
+```bash
+bun Tools/MusicAssistant.ts search --query "example song" --type track
+bun Tools/MusicAssistant.ts play --player Kitchen --uri <uri> --mode replace
+bun Tools/MusicAssistant.ts group --player Kitchen --with Garden
+```
+
+All commands are in [Tools/MusicAssistant.help.md](./Tools/MusicAssistant.help.md).
+
+## Install
+
+You need LifeOS 10, [Bun](https://bun.sh) and a running Music Assistant server. I tested with LifeOS 10.0.215.1 and 10.0.311.1. It does not work with version 8, which lacks a function the tool needs.
+
+```bash
+git clone https://github.com/basjes1977/lifeos-music-assistant.git ~/.claude/skills/MusicAssistant
+```
+
+Keep it in that folder, because the tool loads two functions from the LifeOS install around it. After that, [Setup.md](./Setup.md) explains where to put the server address and the token.
+
+## Things to know before you start
+
+- Music Assistant 2.11.1 cannot create playlists in Apple Music. A new playlist then stays in Music Assistant: you can play it at home, but you will not see it in the Apple Music app. The tool tells you where it put the playlist.
+- According to the Music Assistant docs, the Apple Music login expires after 180 days. You renew it in Music Assistant.
+- `play` puts the new music in front of your old queue and leaves the rest of that queue in place. Add `--mode replace` if you want to clear it.
+- The tool sends your token only to the server address in your Config.md and never prints it. With an `http://` address the token is not encrypted on the way, so only do that on your own network.
+
+## Testing
+
+The tests use a fake server and run in a clean copy of LifeOS:
+
+```bash
+sh scripts/test-in-lifeos.sh
+```
+
+I have used the skill on one setup so far: Music Assistant 2.11.1 with Apple Music and Sonos speakers. I have not tried every command there yet. The `evals` line in [SKILL.md](./SKILL.md) says which ones I have.
+
+## Related projects
+
+- [lifeos-imap](https://github.com/basjes1977/lifeos-imap): use any IMAP mailbox in LifeOS.
+- [lifeos-container](https://github.com/basjes1977/lifeos-container): run LifeOS in a Docker container.
+
+## Licence
+
+[MIT](./LICENSE)
