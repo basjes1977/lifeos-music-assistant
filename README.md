@@ -58,6 +58,7 @@ Keep it in that folder, because the tool loads two functions from the LifeOS ins
 ## Things to know before you start
 
 - Music Assistant 2.11.1 cannot create playlists in Apple Music. A new playlist then stays in Music Assistant: you can play it at home, but you will not see it in the Apple Music app. The tool tells you where it put the playlist.
+- The skill can add a song to your library or favourites, but it cannot take it out again. You do that in Music Assistant.
 - According to the Music Assistant docs, the Apple Music login expires after 180 days. You renew it in Music Assistant.
 - `play` puts the new music in front of your old queue and leaves the rest of that queue in place. Add `--mode replace` if you want to clear it.
 - The tool sends your token only to the server address in your Config.md and never prints it. With an `http://` address the token is not encrypted on the way, so only do that on your own network.
@@ -70,7 +71,7 @@ The tests use a fake server and run in a clean copy of LifeOS:
 sh scripts/test-in-lifeos.sh
 ```
 
-I have used the skill on one setup so far: Music Assistant 2.11.1 with Apple Music and Sonos speakers. I have not tried every command there yet. The `evals` line in [SKILL.md](./SKILL.md) says which ones I have.
+I have used the skill on one setup so far: Music Assistant 2.11.1 with Apple Music and Sonos speakers. Every command works there. The one thing I have not tried is adding songs to a playlist that lives in Apple Music itself. What changed per version is in the [changelog](./CHANGELOG.md).
 
 ## Related projects
 

@@ -5,7 +5,7 @@ description: "Controls the home Music Assistant server via one CLI (Tools/MusicA
 metadata:
   short-description: "Search music, manage playlists and library, and play on home speakers through Music Assistant."
 evals:
-  pending: "bun test ./skills/MusicAssistant runs against a fake server. Live 2026-12-21 against Music Assistant 2.11.1 with Apple Music and Sonos: status, players, search, playlists, create-playlist, add-tracks and remove-track (on a Music Assistant playlist), playlist-tracks, recent, play, queue, next, pause, volume, group, autoplay (reading it). Owed live: ungroup, prev, autoplay --set, favorite, add-to-library, saved-tracks, add-tracks to an Apple Music playlist."
+  pending: "bun test ./skills/MusicAssistant runs against a fake server. Live 2026-12-21 and 2026-12-26 against Music Assistant 2.11.1 with Apple Music and Sonos: status, players, search, playlists, create-playlist, add-tracks and remove-track (on a Music Assistant playlist), playlist-tracks, recent, play, queue, next, pause, volume, group, ungroup, prev, autoplay (reading and setting it), now-playing, saved-tracks, favorite, add-to-library. Owed live: add-tracks to an Apple Music playlist."
 ---
 
 # MusicAssistant
